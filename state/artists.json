@@ -7197,6 +7197,60 @@
       "plays": {
         "2026-11-27T02:12:46Z": "2026-11-27"
       }
+    },
+    "compay segundo": {
+      "name": "Compay Segundo",
+      "plays": {
+        "2026-11-27T21:48:24.611Z": "2026-11-28"
+      }
+    },
+    "julio iglesias": {
+      "name": "Julio Iglesias",
+      "plays": {
+        "2026-11-27T21:44:40.854Z": "2026-11-28"
+      }
+    },
+    "grupo soñador": {
+      "name": "Grupo Soñador",
+      "plays": {
+        "2026-11-27T21:40:40.334Z": "2026-11-28"
+      }
+    },
+    "the mariachis": {
+      "name": "The Mariachis",
+      "plays": {
+        "2026-11-27T21:36:32.885Z": "2026-11-28"
+      }
+    },
+    "manu chao": {
+      "name": "Manu Chao",
+      "plays": {
+        "2026-11-27T21:33:13.813Z": "2026-11-28"
+      }
+    },
+    "ailey": {
+      "name": "ailey",
+      "plays": {
+        "2026-11-27T21:28:33.513Z": "2026-11-28"
+      }
+    },
+    "rodrigo amarante": {
+      "name": "Rodrigo Amarante",
+      "plays": {
+        "2026-11-27T21:26:27.923Z": "2026-11-28"
+      }
+    },
+    "antonio banderas": {
+      "name": "Antonio Banderas",
+      "plays": {
+        "2026-11-27T21:23:55.908Z": "2026-11-28"
+      }
+    },
+    "los lobos": {
+      "name": "Los Lobos",
+      "plays": {
+        "2026-11-27T21:23:55.908Z": "2026-11-28"
+      }
     }
   },
   "baseline_done": true
