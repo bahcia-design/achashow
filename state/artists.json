@@ -4927,6 +4927,61 @@
       ],
       "first_seen": "2026-11-29",
       "muted": false
+    },
+    "bradio": {
+      "name": "BRADIO",
+      "ids": [
+        "spotify:4bykb0rz2eT2t2kzihCsne"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-01",
+      "muted": false
+    },
+    "tak": {
+      "name": "TAK",
+      "ids": [
+        "spotify:51Ce3GImOKK2xAGi3HiNns"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-01",
+      "muted": false
+    },
+    "teen suicide": {
+      "name": "Teen Suicide",
+      "ids": [
+        "spotify:2cAvReLDmjFQtCJFDJbHBU"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-01",
+      "muted": false
+    },
+    "antonio banderas": {
+      "name": "Antonio Banderas",
+      "ids": [
+        "spotify:1EmxvwBQjmCB7e3dOVincQ"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-01",
+      "muted": false
+    },
+    "los lobos": {
+      "name": "Los Lobos",
+      "ids": [
+        "spotify:6OWapcJm9xd55ci9CYbAuT"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-01",
+      "muted": false
     }
   },
   "pending": {
@@ -5006,12 +5061,6 @@
       "name": "FIFTY FIFTY",
       "plays": {
         "2026-09-30T13:12:59.059Z": "2026-09-30"
-      }
-    },
-    "teen suicide": {
-      "name": "Teen Suicide",
-      "plays": {
-        "2026-09-30T12:56:05.434Z": "2026-09-30"
       }
     },
     "alohaii": {
@@ -5276,12 +5325,6 @@
       "name": "Eric Nam",
       "plays": {
         "2026-10-10T05:43:21.316Z": "2026-10-10"
-      }
-    },
-    "bradio": {
-      "name": "BRADIO",
-      "plays": {
-        "2026-10-10T05:36:55.386Z": "2026-10-10"
       }
     },
     "flammy": {
@@ -6116,12 +6159,6 @@
       "name": "Winnie",
       "plays": {
         "2026-11-05T18:06:42.301Z": "2026-11-05"
-      }
-    },
-    "tak": {
-      "name": "TAK",
-      "plays": {
-        "2026-11-05T17:54:59.404Z": "2026-11-05"
       }
     },
     "bentham": {
@@ -7276,18 +7313,6 @@
         "2026-11-27T21:26:27.923Z": "2026-11-28"
       }
     },
-    "antonio banderas": {
-      "name": "Antonio Banderas",
-      "plays": {
-        "2026-11-27T21:23:55.908Z": "2026-11-28"
-      }
-    },
-    "los lobos": {
-      "name": "Los Lobos",
-      "plays": {
-        "2026-11-27T21:23:55.908Z": "2026-11-28"
-      }
-    },
     "crash kings": {
       "name": "Crash Kings",
       "plays": {
@@ -7418,6 +7443,90 @@
       "name": "Chris Isaak",
       "plays": {
         "2026-11-29T01:07:02.193Z": "2026-11-29"
+      }
+    },
+    "te'": {
+      "name": "te'",
+      "plays": {
+        "2026-12-01T00:10:02.076Z": "2026-12-01"
+      }
+    },
+    "edith whiskers": {
+      "name": "Edith Whiskers",
+      "plays": {
+        "2026-12-01T00:05:59.376Z": "2026-12-01"
+      }
+    },
+    "aidan bissett": {
+      "name": "Aidan Bissett",
+      "plays": {
+        "2026-11-30T23:59:55.006Z": "2026-12-01"
+      }
+    },
+    "lilas": {
+      "name": "Lilas",
+      "plays": {
+        "2026-11-30T23:37:03.772Z": "2026-12-01"
+      }
+    },
+    "bk": {
+      "name": "BK",
+      "plays": {
+        "2026-11-30T23:12:38.065Z": "2026-12-01"
+      }
+    },
+    "nave": {
+      "name": "Nave",
+      "plays": {
+        "2026-11-30T23:12:38.065Z": "2026-12-01"
+      }
+    },
+    "el lif beatz": {
+      "name": "El Lif Beatz",
+      "plays": {
+        "2026-11-30T23:12:38.065Z": "2026-12-01"
+      }
+    },
+    "pasteboard": {
+      "name": "Pasteboard",
+      "plays": {
+        "2026-11-30T23:03:13.178Z": "2026-12-01"
+      }
+    },
+    "koda": {
+      "name": "Koda",
+      "plays": {
+        "2026-11-30T22:56:02.278Z": "2026-12-01"
+      }
+    },
+    "bullet for my valentine": {
+      "name": "Bullet For My Valentine",
+      "plays": {
+        "2026-11-30T20:56:05.200Z": "2026-12-01"
+      }
+    },
+    "the struts": {
+      "name": "The Struts",
+      "plays": {
+        "2026-11-30T20:40:42.566Z": "2026-12-01"
+      }
+    },
+    "strawberry guy": {
+      "name": "Strawberry Guy",
+      "plays": {
+        "2026-11-30T18:48:33Z": "2026-12-01"
+      }
+    },
+    "sports": {
+      "name": "Sports",
+      "plays": {
+        "2026-11-30T14:21:34.783Z": "2026-12-01"
+      }
+    },
+    "yes and maybe": {
+      "name": "YES AND MAYBE",
+      "plays": {
+        "2026-11-30T14:17:54.989Z": "2026-12-01"
       }
     }
   },
