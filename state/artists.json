@@ -5103,6 +5103,72 @@
       ],
       "first_seen": "2026-12-02",
       "muted": false
+    },
+    "nouvelle story": {
+      "name": "Nouvelle Story",
+      "ids": [
+        "spotify:2eq1D9x8jRZQa3vAVn5wHi"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-03",
+      "muted": false
+    },
+    "catfish and the bottlemen": {
+      "name": "Catfish and the Bottlemen",
+      "ids": [
+        "spotify:2xaAOVImG2O6lURwqperlD"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-03",
+      "muted": false
+    },
+    "surf curse": {
+      "name": "Surf Curse",
+      "ids": [
+        "spotify:1gl0S9pS0Zw0qfa14rDD3D"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-03",
+      "muted": false
+    },
+    "acasia": {
+      "name": "Acasia",
+      "ids": [
+        "spotify:1UMZTsl3NATkuoHNDYkgor"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-03",
+      "muted": false
+    },
+    "caleb bryant": {
+      "name": "Caleb Bryant",
+      "ids": [
+        "spotify:7p0HF87njbwrsLYQYFkwcn"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-03",
+      "muted": false
+    },
+    "casey edwards": {
+      "name": "Casey Edwards",
+      "ids": [
+        "spotify:1hGdQOfaZ5saQ6JWVuxVDZ"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-03",
+      "muted": false
     }
   },
   "pending": {
@@ -5416,12 +5482,6 @@
       "name": "Dutch Melrose",
       "plays": {
         "2026-10-08T21:04:43.314Z": "2026-10-09"
-      }
-    },
-    "caleb bryant": {
-      "name": "Caleb Bryant",
-      "plays": {
-        "2026-10-08T20:46:40.808Z": "2026-10-09"
       }
     },
     "mekaloton": {
@@ -6756,12 +6816,6 @@
         "2026-11-14T19:52:21.533Z": "2026-11-15"
       }
     },
-    "nouvelle story": {
-      "name": "Nouvelle Story",
-      "plays": {
-        "2026-11-16T21:32:47.909Z": "2026-11-16"
-      }
-    },
     "cyyu": {
       "name": "CyYu",
       "plays": {
@@ -7152,12 +7206,6 @@
         "2026-11-24T02:28:54.949Z": "2026-11-24"
       }
     },
-    "surf curse": {
-      "name": "Surf Curse",
-      "plays": {
-        "2026-11-24T02:25:34.348Z": "2026-11-24"
-      }
-    },
     "teddy hyde": {
       "name": "Teddy Hyde",
       "plays": {
@@ -7240,12 +7288,6 @@
       "name": "Erythrite Throne",
       "plays": {
         "2026-11-24T00:46:58.241Z": "2026-11-24"
-      }
-    },
-    "acasia": {
-      "name": "Acasia",
-      "plays": {
-        "2026-11-24T00:39:48.454Z": "2026-11-24"
       }
     },
     "magickids": {
@@ -7414,12 +7456,6 @@
       "name": "Pedro Viáfora",
       "plays": {
         "2026-11-29T04:16:28.274Z": "2026-11-29"
-      }
-    },
-    "catfish and the bottlemen": {
-      "name": "Catfish and the Bottlemen",
-      "plays": {
-        "2026-11-29T03:58:28.526Z": "2026-11-29"
       }
     },
     "them crooked vultures": {
@@ -7744,6 +7780,126 @@
       "name": "Hekuto Pascal",
       "plays": {
         "2026-12-01T18:09:39.395Z": "2026-12-02"
+      }
+    },
+    "stevie nicks": {
+      "name": "Stevie Nicks",
+      "plays": {
+        "2026-12-03T02:27:06.075Z": "2026-12-03"
+      }
+    },
+    "the maine": {
+      "name": "The Maine",
+      "plays": {
+        "2026-12-03T02:20:03.008Z": "2026-12-03"
+      }
+    },
+    "mygo!!!!!": {
+      "name": "MyGO!!!!!",
+      "plays": {
+        "2026-12-03T02:12:46.560Z": "2026-12-03"
+      }
+    },
+    "パジャマパーティーズ": {
+      "name": "パジャマパーティーズ",
+      "plays": {
+        "2026-12-03T01:52:12.746Z": "2026-12-03"
+      }
+    },
+    "artd4rv": {
+      "name": "ARTD4RV",
+      "plays": {
+        "2026-12-03T01:45:52.852Z": "2026-12-03"
+      }
+    },
+    "dxryl": {
+      "name": "DXRYL",
+      "plays": {
+        "2026-12-03T01:42:25.510Z": "2026-12-03"
+      }
+    },
+    "aaron beatz": {
+      "name": "Aaron Beatz",
+      "plays": {
+        "2026-12-03T01:42:25.510Z": "2026-12-03"
+      }
+    },
+    "cocodillove": {
+      "name": "Cocodillove",
+      "plays": {
+        "2026-12-03T01:42:25.510Z": "2026-12-03"
+      }
+    },
+    "a million in vermillion": {
+      "name": "A Million in Vermillion",
+      "plays": {
+        "2026-12-03T01:39:47.907Z": "2026-12-03"
+      }
+    },
+    "wallows": {
+      "name": "Wallows",
+      "plays": {
+        "2026-12-03T01:32:18.555Z": "2026-12-03"
+      }
+    },
+    "i prevail": {
+      "name": "I Prevail",
+      "plays": {
+        "2026-12-03T01:29:30.890Z": "2026-12-03"
+      }
+    },
+    "the wrecks": {
+      "name": "The Wrecks",
+      "plays": {
+        "2026-12-03T01:25:47.256Z": "2026-12-03"
+      }
+    },
+    "elisha david": {
+      "name": "Elisha David",
+      "plays": {
+        "2026-12-03T01:18:47.624Z": "2026-12-03"
+      }
+    },
+    "carmen goett": {
+      "name": "Carmen Goett",
+      "plays": {
+        "2026-12-03T00:55:53.727Z": "2026-12-03"
+      }
+    },
+    "hoshi": {
+      "name": "HOSHI",
+      "plays": {
+        "2026-12-03T00:43:32.899Z": "2026-12-03"
+      }
+    },
+    "avery anna": {
+      "name": "Avery Anna",
+      "plays": {
+        "2026-12-03T00:41:07.445Z": "2026-12-03"
+      }
+    },
+    "korn": {
+      "name": "Korn",
+      "plays": {
+        "2026-12-03T00:33:04.331Z": "2026-12-03"
+      }
+    },
+    "bershy": {
+      "name": "Bershy",
+      "plays": {
+        "2026-12-02T16:38:46.961Z": "2026-12-03"
+      }
+    },
+    "michelle": {
+      "name": "MICHELLE",
+      "plays": {
+        "2026-12-02T16:27:50.048Z": "2026-12-03"
+      }
+    },
+    "maphra": {
+      "name": "Maphra",
+      "plays": {
+        "2026-12-02T16:25:00.945Z": "2026-12-03"
       }
     }
   },
