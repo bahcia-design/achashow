@@ -5169,6 +5169,72 @@
       ],
       "first_seen": "2026-12-03",
       "muted": false
+    },
+    "aerosmith": {
+      "name": "Aerosmith",
+      "ids": [
+        "spotify:7Ey4PD4MYsKc5I2dolUwbH"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-05",
+      "muted": false
+    },
+    "thefatrat": {
+      "name": "TheFatRat",
+      "ids": [
+        "spotify:3OKg7YbOIatODzkRIbLJR4"
+      ],
+      "reasons": [
+        "3 reproduções"
+      ],
+      "first_seen": "2026-12-05",
+      "muted": false
+    },
+    "the shins": {
+      "name": "The Shins",
+      "ids": [
+        "spotify:4LG4Bs1Gadht7TCrMytQUO"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-05",
+      "muted": false
+    },
+    "qwer": {
+      "name": "QWER",
+      "ids": [
+        "spotify:0XufO9nLOKNN0w0qNrDrZy"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-05",
+      "muted": false
+    },
+    "the raconteurs": {
+      "name": "The Raconteurs",
+      "ids": [
+        "spotify:4wo1267SJuUfHgasdlfNfc"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-05",
+      "muted": false
+    },
+    "kpop demon hunters cast": {
+      "name": "KPop Demon Hunters Cast",
+      "ids": [
+        "spotify:7mW7Tv7NvywKKXqafZo0Lc"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-05",
+      "muted": false
     }
   },
   "pending": {
@@ -5728,12 +5794,6 @@
       "name": "Luísa Sonza",
       "plays": {
         "2026-10-15T20:40:29.907Z": "2026-10-16"
-      }
-    },
-    "qwer": {
-      "name": "QWER",
-      "plays": {
-        "2026-10-15T20:32:11.149Z": "2026-10-16"
       }
     },
     "the night flight orchestra": {
@@ -6780,12 +6840,6 @@
         "2026-11-14T20:06:43.658Z": "2026-11-15"
       }
     },
-    "kpop demon hunters cast": {
-      "name": "KPop Demon Hunters Cast",
-      "plays": {
-        "2026-11-14T20:06:43.658Z": "2026-11-15"
-      }
-    },
     "the plot in you": {
       "name": "The Plot In You",
       "plays": {
@@ -7050,12 +7104,6 @@
         "2026-11-19T20:23:02.792Z": "2026-11-20"
       }
     },
-    "thefatrat": {
-      "name": "TheFatRat",
-      "plays": {
-        "2026-11-21T15:17:52.341Z": "2026-11-21"
-      }
-    },
     "yeat": {
       "name": "Yeat",
       "plays": {
@@ -7150,12 +7198,6 @@
       "name": "Thousand Below",
       "plays": {
         "2026-11-23T19:54:37.994Z": "2026-11-23"
-      }
-    },
-    "the raconteurs": {
-      "name": "The Raconteurs",
-      "plays": {
-        "2026-11-23T19:47:32.152Z": "2026-11-23"
       }
     },
     "roma": {
@@ -7746,12 +7788,6 @@
         "2026-12-02T01:34:11.302Z": "2026-12-02"
       }
     },
-    "the shins": {
-      "name": "The Shins",
-      "plays": {
-        "2026-12-02T01:26:06.740Z": "2026-12-02"
-      }
-    },
     "peter mcconnell": {
       "name": "Peter McConnell",
       "plays": {
@@ -7906,6 +7942,156 @@
       "name": "Candi Staton",
       "plays": {
         "2026-12-04T12:58:20.700Z": "2026-12-04"
+      }
+    },
+    "sennarin": {
+      "name": "SennaRin",
+      "plays": {
+        "2026-12-05T15:35:12.007Z": "2026-12-05"
+      }
+    },
+    "sebastian reuten": {
+      "name": "Sebastian Reuten",
+      "plays": {
+        "2026-12-05T02:17:12.116Z": "2026-12-05"
+      }
+    },
+    "slaydit": {
+      "name": "Slaydit",
+      "plays": {
+        "2026-12-05T02:16:11.898Z": "2026-12-05"
+      }
+    },
+    "enygma": {
+      "name": "Enygma",
+      "plays": {
+        "2026-12-05T02:04:20.956Z": "2026-12-05"
+      }
+    },
+    "madvillain": {
+      "name": "Madvillain",
+      "plays": {
+        "2026-12-05T01:50:42.496Z": "2026-12-05"
+      }
+    },
+    "madlib": {
+      "name": "Madlib",
+      "plays": {
+        "2026-12-05T01:50:42.496Z": "2026-12-05"
+      }
+    },
+    "mf doom": {
+      "name": "MF DOOM",
+      "plays": {
+        "2026-12-05T01:50:42.496Z": "2026-12-05"
+      }
+    },
+    "dire straits": {
+      "name": "Dire Straits",
+      "plays": {
+        "2026-12-05T01:31:33.897Z": "2026-12-05"
+      }
+    },
+    "queen bee": {
+      "name": "QUEEN BEE",
+      "plays": {
+        "2026-12-05T01:27:24.507Z": "2026-12-05"
+      }
+    },
+    "dominic fike": {
+      "name": "Dominic Fike",
+      "plays": {
+        "2026-12-05T01:19:54.295Z": "2026-12-05"
+      }
+    },
+    "1nonly": {
+      "name": "1nonly",
+      "plays": {
+        "2026-12-05T01:06:58.966Z": "2026-12-05"
+      }
+    },
+    "jo yuri": {
+      "name": "JO YURI",
+      "plays": {
+        "2026-12-05T01:04:42.448Z": "2026-12-05"
+      }
+    },
+    "ebony loren": {
+      "name": "Ebony Loren",
+      "plays": {
+        "2026-12-05T00:59:07.630Z": "2026-12-05"
+      }
+    },
+    "jason lapierre": {
+      "name": "Jason LaPierre",
+      "plays": {
+        "2026-12-05T00:59:07.630Z": "2026-12-05"
+      }
+    },
+    "seori": {
+      "name": "Seori",
+      "plays": {
+        "2026-12-05T00:49:38.297Z": "2026-12-05"
+      }
+    },
+    "linus norda": {
+      "name": "Linus Norda",
+      "plays": {
+        "2026-12-05T00:39:19.306Z": "2026-12-05"
+      }
+    },
+    "coyote theory": {
+      "name": "Coyote Theory",
+      "plays": {
+        "2026-12-05T00:35:36.730Z": "2026-12-05"
+      }
+    },
+    "volt vision": {
+      "name": "VOLT VISION",
+      "plays": {
+        "2026-12-05T00:25:42.108Z": "2026-12-05"
+      }
+    },
+    "beneath my shade": {
+      "name": "Beneath My Shade",
+      "plays": {
+        "2026-12-05T00:25:42.108Z": "2026-12-05"
+      }
+    },
+    "style five": {
+      "name": "STYLE FIVE",
+      "plays": {
+        "2026-12-05T00:23:39.690Z": "2026-12-05"
+      }
+    },
+    "huntr/x": {
+      "name": "HUNTR/X",
+      "plays": {
+        "2026-12-05T00:19:40.791Z": "2026-12-05"
+      }
+    },
+    "ejae": {
+      "name": "EJAE",
+      "plays": {
+        "2026-12-05T00:19:40.791Z": "2026-12-05"
+      }
+    },
+    "audrey nuna": {
+      "name": "AUDREY NUNA",
+      "plays": {
+        "2026-12-05T00:19:40.791Z": "2026-12-05"
+      }
+    },
+    "rei ami": {
+      "name": "REI AMI",
+      "plays": {
+        "2026-12-05T00:19:40.791Z": "2026-12-05"
+      }
+    },
+    "dogma": {
+      "name": "Dogma",
+      "plays": {
+        "2026-12-05T00:15:13.706Z": "2026-12-05"
       }
     }
   },
