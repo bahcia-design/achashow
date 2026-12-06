@@ -5235,6 +5235,61 @@
       ],
       "first_seen": "2026-12-05",
       "muted": false
+    },
+    "anitta": {
+      "name": "Anitta",
+      "ids": [
+        "spotify:7FNnA9vBm6EKceENgCGRMb"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-06",
+      "muted": false
+    },
+    "candi staton": {
+      "name": "Candi Staton",
+      "ids": [
+        "spotify:3S34Unhn5yRcaH5K9aU5Et"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-06",
+      "muted": false
+    },
+    "kasino": {
+      "name": "KASINO",
+      "ids": [
+        "spotify:3YgQf7LVQtRKQAuCZuZv3M"
+      ],
+      "reasons": [
+        "3 reproduções"
+      ],
+      "first_seen": "2026-12-06",
+      "muted": false
+    },
+    "m83": {
+      "name": "M83",
+      "ids": [
+        "spotify:63MQldklfxkjYDoUE4Tppz"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-06",
+      "muted": false
+    },
+    "duran duran": {
+      "name": "Duran Duran",
+      "ids": [
+        "spotify:0lZoBs4Pzo7R89JM9lxwoT"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-06",
+      "muted": false
     }
   },
   "pending": {
@@ -7212,12 +7267,6 @@
         "2026-11-24T14:26:20.984Z": "2026-11-24"
       }
     },
-    "m83": {
-      "name": "M83",
-      "plays": {
-        "2026-11-24T13:22:54.605Z": "2026-11-24"
-      }
-    },
     "roar": {
       "name": "Roar",
       "plays": {
@@ -7258,12 +7307,6 @@
       "name": "João Gilberto",
       "plays": {
         "2026-11-24T02:14:26.745Z": "2026-11-24"
-      }
-    },
-    "duran duran": {
-      "name": "Duran Duran",
-      "plays": {
-        "2026-11-24T01:47:11.904Z": "2026-11-24"
       }
     },
     "jovani castellon": {
@@ -7938,12 +7981,6 @@
         "2026-12-02T16:25:00.945Z": "2026-12-03"
       }
     },
-    "candi staton": {
-      "name": "Candi Staton",
-      "plays": {
-        "2026-12-04T12:58:20.700Z": "2026-12-04"
-      }
-    },
     "sennarin": {
       "name": "SennaRin",
       "plays": {
@@ -8092,6 +8129,72 @@
       "name": "Dogma",
       "plays": {
         "2026-12-05T00:15:13.706Z": "2026-12-05"
+      }
+    },
+    "jean-roch": {
+      "name": "Jean-Roch",
+      "plays": {
+        "2026-12-06T05:34:52.994Z": "2026-12-06"
+      }
+    },
+    "tiko's groove": {
+      "name": "Tiko's Groove",
+      "plays": {
+        "2026-12-06T04:10:18.502Z": "2026-12-06"
+      }
+    },
+    "gosha": {
+      "name": "Gosha",
+      "plays": {
+        "2026-12-06T04:10:18.502Z": "2026-12-06"
+      }
+    },
+    "magic box": {
+      "name": "Magic Box",
+      "plays": {
+        "2026-12-06T04:03:11.567Z": "2026-12-06"
+      }
+    },
+    "japanese breakfast": {
+      "name": "Japanese Breakfast",
+      "plays": {
+        "2026-12-06T03:51:59.299Z": "2026-12-06"
+      }
+    },
+    "tove lo": {
+      "name": "Tove Lo",
+      "plays": {
+        "2026-12-06T03:48:43.447Z": "2026-12-06"
+      }
+    },
+    "robert smith": {
+      "name": "Robert Smith",
+      "plays": {
+        "2026-12-06T03:40:25.808Z": "2026-12-06"
+      }
+    },
+    "kousei": {
+      "name": "KOUSEI",
+      "plays": {
+        "2026-12-05T23:37:18.271Z": "2026-12-06"
+      }
+    },
+    "akudetsu": {
+      "name": "AKUDETSU",
+      "plays": {
+        "2026-12-05T23:37:18.271Z": "2026-12-06"
+      }
+    },
+    "eugene": {
+      "name": "EUGENE",
+      "plays": {
+        "2026-12-05T23:37:18.271Z": "2026-12-06"
+      }
+    },
+    "blue encount": {
+      "name": "BLUE ENCOUNT",
+      "plays": {
+        "2026-12-05T23:16:08.516Z": "2026-12-06"
       }
     }
   },
