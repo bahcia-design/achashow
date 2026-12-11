@@ -5290,6 +5290,50 @@
       ],
       "first_seen": "2026-12-06",
       "muted": false
+    },
+    "miki matsubara": {
+      "name": "Miki Matsubara",
+      "ids": [
+        "spotify:4hUmsYcvD8C5zuVSP93jb1"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-11",
+      "muted": false
+    },
+    "eagles of death metal": {
+      "name": "Eagles Of Death Metal",
+      "ids": [
+        "spotify:02uYdhMhCgdB49hZlYRm9o"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-11",
+      "muted": false
+    },
+    "loona": {
+      "name": "LOONA",
+      "ids": [
+        "spotify:52zMTJCKluDlFwMQWmccY7"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-11",
+      "muted": false
+    },
+    "depeche mode": {
+      "name": "Depeche Mode",
+      "ids": [
+        "spotify:762310PdDnwsDxAQxzQkfX"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-11",
+      "muted": false
     }
   },
   "pending": {
@@ -5309,12 +5353,6 @@
       "name": "Jimin",
       "plays": {
         "2026-09-30T17:18:17.848Z": "2026-09-30"
-      }
-    },
-    "depeche mode": {
-      "name": "Depeche Mode",
-      "plays": {
-        "2026-09-30T16:58:02.154Z": "2026-09-30"
       }
     },
     "rüfüs du sol": {
@@ -5345,12 +5383,6 @@
       "name": "Dove Cameron",
       "plays": {
         "2026-09-30T14:03:47.769Z": "2026-09-30"
-      }
-    },
-    "loona": {
-      "name": "LOONA",
-      "plays": {
-        "2026-09-30T13:36:58.251Z": "2026-09-30"
       }
     },
     "coin": {
@@ -6451,12 +6483,6 @@
         "2026-11-05T17:30:13.601Z": "2026-11-05"
       }
     },
-    "miki matsubara": {
-      "name": "Miki Matsubara",
-      "plays": {
-        "2026-11-05T13:55:10.008Z": "2026-11-05"
-      }
-    },
     "a2o lite": {
       "name": "A2O LITE",
       "plays": {
@@ -6587,12 +6613,6 @@
       "name": "East Of Eden",
       "plays": {
         "2026-11-08T13:18:23.166Z": "2026-11-08"
-      }
-    },
-    "eagles of death metal": {
-      "name": "Eagles Of Death Metal",
-      "plays": {
-        "2026-11-08T12:56:08.173Z": "2026-11-08"
       }
     },
     "kempa": {
@@ -8195,6 +8215,114 @@
       "name": "BLUE ENCOUNT",
       "plays": {
         "2026-12-05T23:16:08.516Z": "2026-12-06"
+      }
+    },
+    "lindsey stirling": {
+      "name": "Lindsey Stirling",
+      "plays": {
+        "2026-12-11T01:34:21.122Z": "2026-12-11"
+      }
+    },
+    "jacal": {
+      "name": "jacal",
+      "plays": {
+        "2026-12-11T01:17:04.114Z": "2026-12-11"
+      }
+    },
+    "michael bublé": {
+      "name": "Michael Bublé",
+      "plays": {
+        "2026-12-11T01:13:48.118Z": "2026-12-11"
+      }
+    },
+    "mingyu": {
+      "name": "MINGYU",
+      "plays": {
+        "2026-12-11T01:07:01.759Z": "2026-12-11"
+      }
+    },
+    "junko ohashi": {
+      "name": "Junko Ohashi",
+      "plays": {
+        "2026-12-11T01:03:25.759Z": "2026-12-11"
+      }
+    },
+    "yurie kokubu": {
+      "name": "Yurie Kokubu",
+      "plays": {
+        "2026-12-11T00:59:26.216Z": "2026-12-11"
+      }
+    },
+    "meiko nakahara": {
+      "name": "Meiko Nakahara",
+      "plays": {
+        "2026-12-11T00:56:16.516Z": "2026-12-11"
+      }
+    },
+    "yasuha": {
+      "name": "Yasuha",
+      "plays": {
+        "2026-12-11T00:51:52.217Z": "2026-12-11"
+      }
+    },
+    "mariya takeuchi": {
+      "name": "Mariya Takeuchi",
+      "plays": {
+        "2026-12-11T00:43:21.317Z": "2026-12-11"
+      }
+    },
+    "masayoshi takanaka": {
+      "name": "Masayoshi Takanaka",
+      "plays": {
+        "2026-12-11T00:33:14.107Z": "2026-12-11"
+      }
+    },
+    "kingo hamada": {
+      "name": "Kingo Hamada",
+      "plays": {
+        "2026-12-11T00:27:20.588Z": "2026-12-11"
+      }
+    },
+    "tomoko aran": {
+      "name": "Tomoko Aran",
+      "plays": {
+        "2026-12-11T00:22:36.320Z": "2026-12-11"
+      }
+    },
+    "avenged sevenfold": {
+      "name": "Avenged Sevenfold",
+      "plays": {
+        "2026-12-10T21:07:46.001Z": "2026-12-11"
+      }
+    },
+    "henri bardot": {
+      "name": "Henri Bardot",
+      "plays": {
+        "2026-12-10T19:25:24.714Z": "2026-12-11"
+      }
+    },
+    "misfits": {
+      "name": "Misfits",
+      "plays": {
+        "2026-12-10T19:20:46.816Z": "2026-12-11"
+      }
+    },
+    "yui": {
+      "name": "YUI",
+      "plays": {
+        "2026-12-10T19:17:46.101Z": "2026-12-11"
+      }
+    },
+    "inzo": {
+      "name": "INZO",
+      "plays": {
+        "2026-12-10T19:07:15.978Z": "2026-12-11"
+      }
+    },
+    "ghost data": {
+      "name": "GHOST DATA",
+      "plays": {
+        "2026-12-10T18:29:34.943Z": "2026-12-11"
       }
     }
   },
