@@ -5334,6 +5334,61 @@
       ],
       "first_seen": "2026-12-11",
       "muted": false
+    },
+    "black sabbath": {
+      "name": "Black Sabbath",
+      "ids": [
+        "spotify:5M52tdBnJaKSvOpJGz8mfZ"
+      ],
+      "reasons": [
+        "4 reproduções"
+      ],
+      "first_seen": "2026-12-12",
+      "muted": false
+    },
+    "the wrecks": {
+      "name": "The Wrecks",
+      "ids": [
+        "spotify:458aS6ALc3QkzwfR5USt34"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-12",
+      "muted": false
+    },
+    "cage the elephant": {
+      "name": "Cage The Elephant",
+      "ids": [
+        "spotify:26T3LtbuGT1Fu9m0eRq5X3"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-12",
+      "muted": false
+    },
+    "public theatre": {
+      "name": "Public Theatre",
+      "ids": [
+        "spotify:4wGKHMISYQOx8QaxCS1U1M"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-12",
+      "muted": false
+    },
+    "u2": {
+      "name": "U2",
+      "ids": [
+        "spotify:51Blml2LZPmy7TTiAg47vQ"
+      ],
+      "reasons": [
+        "3 reproduções"
+      ],
+      "first_seen": "2026-12-12",
+      "muted": false
     }
   },
   "pending": {
@@ -5557,12 +5612,6 @@
       "name": "One Direction",
       "plays": {
         "2026-10-06T23:12:03.427Z": "2026-10-07"
-      }
-    },
-    "u2": {
-      "name": "U2",
-      "plays": {
-        "2026-10-08T15:58:35.679Z": "2026-10-08"
       }
     },
     "fuller": {
@@ -6597,12 +6646,6 @@
         "2026-11-08T13:36:18.626Z": "2026-11-08"
       }
     },
-    "cage the elephant": {
-      "name": "Cage The Elephant",
-      "plays": {
-        "2026-11-08T13:34:09.231Z": "2026-11-08"
-      }
-    },
     "togenashi togeari": {
       "name": "TOGENASHI TOGEARI",
       "plays": {
@@ -6793,12 +6836,6 @@
       "name": "Underground",
       "plays": {
         "2026-11-12T02:40:57.695Z": "2026-11-12"
-      }
-    },
-    "black sabbath": {
-      "name": "Black Sabbath",
-      "plays": {
-        "2026-11-12T02:32:40.967Z": "2026-11-12"
       }
     },
     "maroon 5": {
@@ -7611,12 +7648,6 @@
         "2026-11-29T01:59:24.817Z": "2026-11-29"
       }
     },
-    "public theatre": {
-      "name": "Public Theatre",
-      "plays": {
-        "2026-11-29T01:48:09.705Z": "2026-11-29"
-      }
-    },
     "whirr": {
       "name": "Whirr",
       "plays": {
@@ -7945,12 +7976,6 @@
       "name": "I Prevail",
       "plays": {
         "2026-12-03T01:29:30.890Z": "2026-12-03"
-      }
-    },
-    "the wrecks": {
-      "name": "The Wrecks",
-      "plays": {
-        "2026-12-03T01:25:47.256Z": "2026-12-03"
       }
     },
     "elisha david": {
@@ -8323,6 +8348,42 @@
       "name": "GHOST DATA",
       "plays": {
         "2026-12-10T18:29:34.943Z": "2026-12-11"
+      }
+    },
+    "wunderhorse": {
+      "name": "Wunderhorse",
+      "plays": {
+        "2026-12-11T23:00:23.887Z": "2026-12-12"
+      }
+    },
+    "mötley crüe": {
+      "name": "Mötley Crüe",
+      "plays": {
+        "2026-12-11T20:52:55.671Z": "2026-12-12"
+      }
+    },
+    "wasia project": {
+      "name": "Wasia Project",
+      "plays": {
+        "2026-12-11T20:31:03.243Z": "2026-12-12"
+      }
+    },
+    "glass beach": {
+      "name": "glass beach",
+      "plays": {
+        "2026-12-11T19:36:44.742Z": "2026-12-12"
+      }
+    },
+    "avril lavigne": {
+      "name": "Avril Lavigne",
+      "plays": {
+        "2026-12-11T19:30:42.889Z": "2026-12-12"
+      }
+    },
+    "gigi perez": {
+      "name": "Gigi Perez",
+      "plays": {
+        "2026-12-11T19:05:04.736Z": "2026-12-12"
       }
     }
   },
