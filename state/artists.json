@@ -5389,6 +5389,28 @@
       ],
       "first_seen": "2026-12-12",
       "muted": false
+    },
+    "wunderhorse": {
+      "name": "Wunderhorse",
+      "ids": [
+        "spotify:41pd7r1XBRsvdxY3vHEgib"
+      ],
+      "reasons": [
+        "top:short_term"
+      ],
+      "first_seen": "2026-12-13",
+      "muted": false
+    },
+    "wallows": {
+      "name": "Wallows",
+      "ids": [
+        "spotify:0NIPkIjTV8mB795yEIiPYL"
+      ],
+      "reasons": [
+        "2 reproduções"
+      ],
+      "first_seen": "2026-12-13",
+      "muted": false
     }
   },
   "pending": {
@@ -7966,12 +7988,6 @@
         "2026-12-03T01:39:47.907Z": "2026-12-03"
       }
     },
-    "wallows": {
-      "name": "Wallows",
-      "plays": {
-        "2026-12-03T01:32:18.555Z": "2026-12-03"
-      }
-    },
     "i prevail": {
       "name": "I Prevail",
       "plays": {
@@ -8350,12 +8366,6 @@
         "2026-12-10T18:29:34.943Z": "2026-12-11"
       }
     },
-    "wunderhorse": {
-      "name": "Wunderhorse",
-      "plays": {
-        "2026-12-11T23:00:23.887Z": "2026-12-12"
-      }
-    },
     "mötley crüe": {
       "name": "Mötley Crüe",
       "plays": {
@@ -8384,6 +8394,54 @@
       "name": "Gigi Perez",
       "plays": {
         "2026-12-11T19:05:04.736Z": "2026-12-12"
+      }
+    },
+    "royel otis": {
+      "name": "Royel Otis",
+      "plays": {
+        "2026-12-12T15:12:26.934Z": "2026-12-13"
+      }
+    },
+    "keo": {
+      "name": "Keo",
+      "plays": {
+        "2026-12-12T15:05:40.886Z": "2026-12-13"
+      }
+    },
+    "pentire": {
+      "name": "Pentire",
+      "plays": {
+        "2026-12-12T15:03:28.992Z": "2026-12-13"
+      }
+    },
+    "the war on drugs": {
+      "name": "The War On Drugs",
+      "plays": {
+        "2026-12-12T14:57:18.987Z": "2026-12-13"
+      }
+    },
+    "lucius": {
+      "name": "Lucius",
+      "plays": {
+        "2026-12-12T14:57:18.987Z": "2026-12-13"
+      }
+    },
+    "the reytons": {
+      "name": "The Reytons",
+      "plays": {
+        "2026-12-12T14:51:50.936Z": "2026-12-13"
+      }
+    },
+    "swim school": {
+      "name": "swim school",
+      "plays": {
+        "2026-12-12T14:49:06.743Z": "2026-12-13"
+      }
+    },
+    "mik ivy": {
+      "name": "Mik Ivy",
+      "plays": {
+        "2026-12-12T14:03:32.901Z": "2026-12-13"
       }
     }
   },
